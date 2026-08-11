@@ -1,0 +1,11 @@
+# Data (proprietary / not for redistribution)
+*.csv
+data/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
